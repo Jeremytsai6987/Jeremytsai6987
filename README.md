@@ -5,7 +5,7 @@
 <details><summary>Portfolio-CLICK ME</summary>
 </details>
 
-- I'm Ya-Wei (Jeremy) Tsai, an Applied Scientist at Amazon focused on search science, query understanding, personalization, and machine learning.
+- I'm an Applied Scientist at Amazon.
 - I earned my M.S. in Computer Science from the University of Chicago in March 2025. My background spans machine learning research, data engineering, and cloud-based application development.
 - I'm interested in advancing search and personalized experiences through applied machine learning.
 
