@@ -35,9 +35,7 @@
 
 **Professional Experience:**
 
-- **Amazon**
-  - Applied Scientist, 2026 – Present
-  - Focus areas: Search Science, Query Understanding, Personalization, and Machine Learning
+- **Amazon** · Applied Scientist (2026–Present)
 
 - **Fermilab (Data Science Clinic)** (Chicago, IL)
      - Data Science Intern, March 2024 – June 2024
