@@ -1,6 +1,6 @@
 ### Hi, I'm Ya-Wei (Jeremy) Tsai 👋 
 
-<img align="right" alt="Ichinose Uruha from VSPO!" src="https://media1.tenor.com/m/eFAl4hWFsPUAAAAd/vspo-%E3%81%B6%E3%81%84%E3%81%99%E3%81%BD%E3%81%A3.gif" width="400" />
+<img align="right" alt="Abbey Road album cover by The Beatles" src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/db/61/dfdb615d-47f8-06e9-9533-b96daccc029f/18UMGIM31076.rgb.jpg/600x600bb.jpg" width="300" />
 
 <details><summary>Portfolio-CLICK ME</summary>
 </details>
